@@ -6,20 +6,20 @@
 <p align="center"><strong>Text, voice and screen sharing · Chat, voz e transmissão de tela</strong></p>
 <p align="center"><a href="#english">English</a> · <a href="#portugues">Português</a> · <a href="#gallery">Gallery / Galeria</a></p>
 
-## Downloads · 0.8.4
+## Downloads · 0.8.5
 
 | Plataforma / Platform | Download | Como usar / Getting started |
 | --- | --- | --- |
 | **Windows** | [⬇ Baixar para Windows · EXE](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus.exe) | Abra o executável. / Run the client. |
 | **Android 8+** | [⬇ Baixar para Android · APK](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus-Android.apk) | Instale o APK. / Install the APK. |
-| **iPhone** | [Abrir no Safari / Open in Safari](https://nexus.servegame.com:8765/) | Compartilhar → Adicionar à Tela de Início / Share → Add to Home Screen |
+| **iPhone** | [Abrir no Safari / Open in Safari](https://lilexus.duckdns.org:8765/) | Compartilhar → Adicionar à Tela de Início / Share → Add to Home Screen |
 | **Chromebook** | [⬇ Baixar para ChromeOS · ZIP](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus-Chromebook.zip) | Extraia e abra `Instalar.html`. / Extract and open `Instalar.html`. |
 
 [Conferir downloads / Verify downloads · SHA-256](downloads/SHA256SUMS.txt)
 
-**iPhone e Chromebook** · Também dá para [abrir o Lilexus](https://nexus.servegame.com:8765/) com o servidor online e HTTPS válido. No Safari, use **Compartilhar → Adicionar à Tela de Início**. No Chrome, escolha **Instalar**. O perfil opcional do iPhone é um atalho sem assinatura e não instala certificados.
+**iPhone e Chromebook** · Também dá para [abrir o Lilexus](https://lilexus.duckdns.org:8765/) com o servidor online e HTTPS válido. No Safari, use **Compartilhar → Adicionar à Tela de Início**. No Chrome, escolha **Instalar**. O perfil opcional do iPhone é um atalho sem assinatura e não instala certificados.
 
-**iPhone and Chromebook** · You can also [open Lilexus](https://nexus.servegame.com:8765/) when the server is online with trusted HTTPS. Choose **Share → Add to Home Screen** in Safari or **Install** in Chrome. The optional unsigned iPhone profile adds a shortcut only.
+**iPhone and Chromebook** · You can also [open Lilexus](https://lilexus.duckdns.org:8765/) when the server is online with trusted HTTPS. Choose **Share → Add to Home Screen** in Safari or **Install** in Chrome. The optional unsigned iPhone profile adds a shortcut only.
 
 ## English
 

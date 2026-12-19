@@ -723,7 +723,7 @@
 			<key>Precomposed</key>
 			<true/>
 			<key>URL</key>
-			<string>https://nexus.servegame.com:8765/</string>
+			<string>https://lilexus.duckdns.org:8765/</string>
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
