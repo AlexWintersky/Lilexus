@@ -3,14 +3,29 @@
 </p>
 
 <h1 align="center">Lilexus</h1>
-<p align="center"><strong>Text, voice and screen sharing on a server you run.</strong></p>
+<p align="center"><strong>Text, voice and screen sharing · Chat, voz e transmissão de tela</strong></p>
 <p align="center"><a href="#english">English</a> · <a href="#portugues">Português</a> · <a href="#gallery">Gallery / Galeria</a></p>
+
+## Downloads · 0.8.3
+
+| Plataforma / Platform | Download | Como usar / Getting started |
+| --- | --- | --- |
+| **Windows** | [⬇ Baixar para Windows · EXE](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus.exe) | Abra o executável. / Run the client. |
+| **Android 8+** | [⬇ Baixar para Android · APK](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus-Android.apk) | Instale o APK. / Install the APK. |
+| **iPhone** | [⬇ Baixar perfil · Web Clip](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus-iPhone.mobileconfig) | Atalho para a Tela de Início. / Home Screen shortcut. |
+| **Chromebook** | [⬇ Baixar para ChromeOS · ZIP](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus-Chromebook.zip) | Extraia e abra `Instalar.html`. / Extract and open `Instalar.html`. |
+
+[Conferir downloads / Verify downloads · SHA-256](downloads/SHA256SUMS.txt)
+
+**iPhone e Chromebook** · Também dá para [abrir o Lilexus](https://nexus.servegame.com:8765/) com o servidor online e HTTPS válido. No Safari, use **Compartilhar → Adicionar à Tela de Início**. No Chrome, escolha **Instalar**. O perfil opcional do iPhone é um atalho sem assinatura e não instala certificados.
+
+**iPhone and Chromebook** · You can also [open Lilexus](https://nexus.servegame.com:8765/) when the server is online with trusted HTTPS. Choose **Share → Add to Home Screen** in Safari or **Install** in Chrome. The optional unsigned iPhone profile adds a shortcut only.
 
 ## English
 
 Lilexus continues **DiscordNexus**, a project created by **[Winter](https://github.com/AlexWintersky) and Aline**. It brings a Windows client and a self-hosted server together so a group can meet in a voice room, switch text channels and share a screen without leaving the call.
 
-> **Closed source · Portfolio only.** This repository contains screenshots and a visual overview. Neither the source code nor the client or server binaries are distributed here.
+> **Closed source.** Only client downloads are distributed here. The server and source code remain private.
 
 ![Lilexus desktop showing text channels, reactions, voice controls and the member list](media/chat.png)
 
@@ -34,7 +49,7 @@ Voice stays on the server in both modes. If a peer relay fails, the server takes
 
 O Lilexus dá continuidade ao **DiscordNexus**, projeto criado por **[Winter](https://github.com/AlexWintersky) e Aline**. Com o cliente para Windows e o servidor que o próprio grupo pode hospedar, dá para conversar por voz, alternar entre canais de texto e compartilhar a tela sem sair da chamada.
 
-> **Código fechado · Apenas para portfólio.** Este repositório apresenta o projeto em imagens. O código-fonte e os executáveis do cliente e do servidor não são distribuídos aqui.
+> **Código fechado.** Apenas os clientes estão disponíveis para download. O servidor e o código-fonte permanecem privados.
 
 ### Do convite à transmissão
 
