@@ -6,7 +6,7 @@
 <p align="center"><strong>Text, voice and screen sharing · Chat, voz e transmissão de tela</strong></p>
 <p align="center"><a href="#english">English</a> · <a href="#portugues">Português</a> · <a href="#gallery">Gallery / Galeria</a></p>
 
-## Downloads · 0.8.21
+## Downloads · 0.8.25
 
 | Plataforma / Platform | Download | Como usar / Getting started |
 | --- | --- | --- |
