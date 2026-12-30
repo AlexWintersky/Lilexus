@@ -6,7 +6,7 @@
 	<array>
 		<dict>
 			<key>FullScreen</key>
-			<true/>
+			<false/>
 			<key>Icon</key>
 			<data>
 			iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAAAXNS
@@ -727,7 +727,7 @@
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>Adiciona somente o atalho web do Lilexus à Tela de Início. Não instala certificados.</string>
+	<string>Adiciona um atalho do Lilexus que abre no navegador. Para chamadas, use o Safari. Não instala certificados.</string>
 	<key>PayloadDisplayName</key>
 	<string>Lilexus</string>
 	<key>PayloadIdentifier</key>
