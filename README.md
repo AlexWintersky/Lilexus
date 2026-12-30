@@ -6,10 +6,11 @@
 <p align="center"><strong>Text, voice and screen sharing · Chat, voz e transmissão de tela</strong></p>
 <p align="center"><a href="#english">English</a> · <a href="#portugues">Português</a> · <a href="#gallery">Gallery / Galeria</a></p>
 
-## Downloads · 0.8.25
+## Downloads · 0.8.26
 
 | Plataforma / Platform | Download | Como usar / Getting started |
 | --- | --- | --- |
+| **Windows · Atualizador** | [LilexusUpdater.exe](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/LilexusUpdater.exe) | Guarde em uma pasta permanente e abra para instalar ou atualizar o cliente. / Save in a permanent folder and run to install or update. |
 | **Windows** | [⬇ Baixar para Windows · EXE](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus.exe) | Abra o executável. / Run the client. |
 | **Android 8+** | [⬇ Baixar para Android · APK](https://github.com/AlexWintersky/Lilexus/raw/refs/heads/main/downloads/Lilexus-Android.apk) | Instale o APK. / Install the APK. |
 | **iPhone** | [Abrir no Safari / Open in Safari](https://lilexus.duckdns.org:8765/) | Compartilhar → Adicionar à Tela de Início / Share → Add to Home Screen |
